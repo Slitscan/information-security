@@ -8,5 +8,5 @@
 - OnePassword
 - Firefox/passwords
 #### Privacy
-내 웹 활동을 제3자가 알 수 없게 끔하자 (사실 안해도 됨).
+내 웹 활동을 제3자가 알 수 없게 끔하자. 사실, 이것까진 안해도 됨.
 - PortMaster
